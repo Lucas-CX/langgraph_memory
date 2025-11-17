@@ -1,0 +1,17 @@
+# LangGraph ReAct Agent 依赖
+langgraph>=0.2.28
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langchain-anthropic>=0.2.0
+langchain-community>=0.3.0
+
+# 阿里通义千问支持
+dashscope>=1.14.0
+
+# 必需依赖
+python-dotenv>=1.0.0
+
+# 可选依赖（用于特定功能）
+# ipython>=8.0.0  # 用于 Jupyter 环境中的图可视化
+# pygraphviz>=1.11  # 用于生成图结构可视化
+
